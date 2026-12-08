@@ -45,27 +45,20 @@ profile.
     cd ./priv
     ```
 
-4.  **Create a file named `data.txt` inside the `priv` folder.**\
-    *This file will be modified by the script.*
-
-5.  **Copy the `main.py` script into the `priv` folder.**\
-    *You can download `main.py` from this repository or copy it
-    manually.*
-
-6.  **Run the script:**
+4.  **Run the script:**
 
     ``` bash
     python main.py
     ```
 
-7.  **Follow the on-screen prompts:**
+5.  **Follow the on-screen prompts:**
 
     -   Enter the number of commits to generate.
     -   Confirm or change the repository path (default: current
         directory).
     -   Confirm or change the filename to modify (default: `data.txt`).
 
-8.  **Review the changes before publishing them to your repository.**
+6.  **Review the changes before publishing them to your repository.**
 
 ------------------------------------------------------------------------
 
